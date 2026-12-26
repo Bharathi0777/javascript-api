@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🛍️ Product Store</h1>
+  <button id="cartBtn">🛒 Cart (<span id="cartCount">0</span>)</button>
+</header>
+
+<div id="error" class="error hidden"></div>
+
+<section class="controls">
+  <input id="search" type="text" placeholder="Search products...">
+  <select id="sort">
+    <option value="">Sort by</option>
+    <option value="low">Price: Low to High</option>
+    <option value="high">Price: High to Low</option>
+    <option value="rating">Rating</option>
+  </select>
+</section>
+
+<nav id="categories" class="categories"></nav>
+
+<main id="products" class="products"></main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
